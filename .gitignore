@@ -2,6 +2,7 @@
 logs/
 *.log
 npm-debug.log
+pnpm-debug.log
 yarn-debug.log
 yarn-error.log
 
@@ -14,11 +15,12 @@ pids
 # Dependency directories
 node_modules/
 jspm_packages/
-package-lock.json
 
 # Optional npm cache directory
 .npm
-.husky
+
+# Husky internals (the hooks themselves are committed)
+.husky/_
 
 # Output directory
 dist
